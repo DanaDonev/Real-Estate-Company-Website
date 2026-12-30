@@ -1,8 +1,8 @@
 /* Colours from the company logo, plus warm neutrals that go with them */
 :root {
-  --color-primary: #961710;
-  --color-primary-dark: #741109;
-  --color-primary-darker: #5e0e09;
+  --color-primary: #bb281d;
+  --color-primary-dark: #a7251c;
+  --color-primary-darker: #8a1e17;
   --color-rose: #c9b9b9;
   --color-rose-tint: #f3eceb;
 
@@ -124,4 +124,20 @@ p {
 :focus-visible {
   outline: 3px solid var(--color-rose);
   outline-offset: 2px;
+}
+
+/* Simple page layout, used by the pages that are not built yet */
+.page {
+  padding-top: 64px;
+  padding-bottom: 96px;
+}
+
+.page h1 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.page p {
+  color: var(--color-text-muted);
 }

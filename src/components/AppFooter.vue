@@ -5,7 +5,7 @@ const year = new Date().getFullYear()
 </script>
 
 <template>
-  <footer id="contact" class="footer">
+  <footer class="footer">
     <div class="container footer__inner">
       <p class="footer__name">{{ company.name }}</p>
       <div class="footer__contact">
