@@ -11,7 +11,10 @@ const router = createRouter({
     { path: '/apartments', name: 'apartments', component: () => import('../views/ApartmentsView.vue') },
     { path: '/apartments/:id', name: 'apartment', component: () => import('../views/ApartmentView.vue') },
     { path: '/contact', name: 'contact', component: () => import('../views/ContactView.vue') },
+    // Sign in, sign up and forgot password (split screen with the photo)
     { path: '/login', name: 'login', component: () => import('../views/LoginView.vue') },
+    { path: '/signup', name: 'signup', component: () => import('../views/SignupView.vue') },
+    { path: '/forgot-password', name: 'forgot-password', component: () => import('../views/ForgotPasswordView.vue') },
 
     // Logged-in user (login check added later)
     { path: '/account', redirect: '/account/properties' },
