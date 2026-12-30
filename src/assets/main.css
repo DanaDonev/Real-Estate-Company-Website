@@ -141,3 +141,101 @@ p {
 .page p {
   color: var(--color-text-muted);
 }
+
+/* ---------- Login and sign-up (layout is in AuthLayout.vue) ---------- */
+.auth__title {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.auth__lead {
+  margin: 6px 0 24px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.auth__form {
+  display: grid;
+  gap: 10px;
+}
+
+.auth__submit {
+  width: 100%;
+  min-height: 44px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-top: 6px;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.auth__submit:active {
+  transform: scale(0.99);
+}
+
+.auth__switch {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+  text-align: center;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.auth__switch a {
+  font-weight: 700;
+}
+
+/* ---------- Form fields (the text fields themselves are in FormField.vue) ---------- */
+.field__error {
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+
+.check input {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin-top: 1px;
+  accent-color: var(--color-primary);
+}
+
+.notice {
+  padding: 10px 12px;
+  border-radius: var(--radius);
+  font-size: 13px;
+  line-height: 1.5;
+  background: var(--color-rose-tint);
+  color: var(--color-text);
+}
+
+.auth__forgot {
+  justify-self: end;
+  margin-top: -2px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* two fields side by side, e.g. name and surname */
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.auth__checks {
+  display: grid;
+  gap: 8px;
+  margin-top: 4px;
+}
